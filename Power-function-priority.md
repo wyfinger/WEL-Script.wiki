@@ -2,6 +2,8 @@ different math packages and calculate the degree in different ways
 
 ![calcpad](/wyfinger/WEL-Script/wiki/imgs/power/calcpad.png)
 
+![matlab](/wyfinger/WEL-Script/wiki/imgs/power/matlab.png)
+
 ![octave](/wyfinger/WEL-Script/wiki/imgs/power/octave.png)
 
 ![python](/wyfinger/WEL-Script/wiki/imgs/power/python.png)
